@@ -1,0 +1,30 @@
+/home/runner/work/goose-course-maps/goose-course-maps/tools/fetch_hole_detail.py:67: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  greens = [(f["properties"]["osm_id"], shp_transform(lambda x, y, z=None: to_utm.transform(x, y), shape(f["geometry"])))
+[detail] hole 1: green osm 1056933387 (474 m2)
+[detail] hole 1: 176266 ground points around the green
+[detail] hole 1: aerial clip 1288x1146 (2.1 MB)
+[detail] hole 2: green osm 1056933390 (695 m2)
+[detail] hole 2: 166844 ground points around the green
+[detail] hole 2: aerial clip 1260x973 (1.8 MB)
+[detail] hole 3: green osm 1056933394 (338 m2)
+[detail] hole 3: 135492 ground points around the green
+[detail] hole 3: aerial clip 1144x1224 (2.0 MB)
+[detail] hole 4: green osm 1056933397 (562 m2)
+[detail] hole 4: 169393 ground points around the green
+[detail] hole 4: aerial clip 993x1234 (1.8 MB)
+[detail] hole 5: green osm 1056933400 (311 m2)
+[detail] hole 5: 142083 ground points around the green
+[detail] hole 5: aerial clip 1296x1117 (2.1 MB)
+[detail] hole 6: green osm 1056933375 (591 m2)
+[detail] hole 6: 204091 ground points around the green
+[detail] hole 6: aerial clip 1309x1146 (2.1 MB)
+[detail] hole 7: green osm 1056933378 (331 m2)
+[detail] hole 7: 153124 ground points around the green
+[detail] hole 7: aerial clip 1242x1118 (2.0 MB)
+[detail] hole 8: green osm 1056933381 (339 m2)
+[detail] hole 8: 136871 ground points around the green
+[detail] hole 8: aerial attempt 1 failed (502 Server Error: Bad Gateway for url: https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=543342.6127835106%2C4179948.093704454%2C543670.2944941341%2C4180335.736084332&bboxSR=32610&imageSR=32610&size=983%2C1162&format=png&pixelType=U8&bandIds=0%2C1%2C2&interpolation=RSP_CubicConvolution&f=image); retrying
+[detail] hole 8: aerial clip 983x1162 (1.6 MB)
+[detail] hole 9: green osm 1056933384 (358 m2)
+[detail] hole 9: 123043 ground points around the green
+[detail] hole 9: aerial clip 1125x1341 (2.1 MB)
